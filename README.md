@@ -24,4 +24,4 @@ curl -X POST http://localhost:3000/send \
 
 curl -X POST http://localhost:3000/send \
 -H "Content-Type: application/json" \
--d '{"orderId12234":"Order #1000 send", "message":"Test"}'
+-d '{"orderId12234":"Order #1000 send", "message":"Test"}'# KTTKPM_Tuan01
